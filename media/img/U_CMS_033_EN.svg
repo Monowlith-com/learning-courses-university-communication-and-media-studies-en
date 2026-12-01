@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 420" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Combining findings from two sources</title>
+<desc id="desc">The first two steps can be performed separately. The comparison makes each finding and its scope visible.</desc>
+<rect width="1024" height="420" fill="#fff"/>
+<path d="M48 118H976" stroke="#b9c2ca" stroke-width="2"/>
+<text x="48" y="56" font-family="system-ui, sans-serif" font-size="32" font-weight="650" fill="#102338">Combining findings from two sources</text>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 1L9 5L0 9" fill="none" stroke="#546676" stroke-width="1.5"/></marker></defs>
+<path d="M227 263V275H478V288 M795 263V275H546V288" stroke="#748592" stroke-width="3" fill="none"/>
+<rect x="90" y="150" width="274" height="111" rx="13" fill="#fff" stroke="#115364" stroke-width="2"/>
+<circle cx="227" cy="171" r="5" fill="#115364"/>
+<text x="227" y="219" text-anchor="middle" font-family="system-ui, sans-serif" font-size="21" fill="#172b40">Describe the texts</text>
+<rect x="657" y="150" width="274" height="111" rx="13" fill="#fff" stroke="#394486" stroke-width="2"/>
+<circle cx="794" cy="171" r="5" fill="#394486"/>
+<text x="794" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="21" fill="#172b40">Analyze the</text>
+<text x="794" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="21" fill="#172b40">interviews</text>
+<rect x="373" y="288" width="274" height="111" rx="13" fill="#fff" stroke="#69421c" stroke-width="2"/>
+<circle cx="510" cy="309" r="5" fill="#69421c"/>
+<text x="510" y="344" text-anchor="middle" font-family="system-ui, sans-serif" font-size="21" fill="#172b40">Integrate the</text>
+<text x="510" y="370" text-anchor="middle" font-family="system-ui, sans-serif" font-size="21" fill="#172b40">findings</text>
+</svg>

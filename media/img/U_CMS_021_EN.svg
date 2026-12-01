@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 420" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">One story in three editorial formats</title>
+<desc id="desc">All three formats verify facts. The brief reports the latest developments, the explainer makes the process and data intelligible, and the opinion piece discloses its evaluative perspective.</desc>
+<rect width="1024" height="420" fill="#fff"/>
+<path d="M48 118H976" stroke="#b9c2ca" stroke-width="2"/>
+<text x="48" y="56" font-family="system-ui, sans-serif" font-size="32" font-weight="650" fill="#102338">One story in three editorial formats</text>
+<rect x="48" y="170" width="274" height="111" rx="13" fill="#fff" stroke="#115364" stroke-width="2"/>
+<circle cx="185" cy="191" r="5" fill="#115364"/>
+<text x="185" y="239" text-anchor="middle" font-family="system-ui, sans-serif" font-size="21" fill="#172b40">Brief on developments</text>
+<rect x="375" y="170" width="274" height="111" rx="13" fill="#fff" stroke="#394486" stroke-width="2"/>
+<circle cx="512" cy="191" r="5" fill="#394486"/>
+<text x="512" y="226" text-anchor="middle" font-family="system-ui, sans-serif" font-size="21" fill="#172b40">Explainer on the</text>
+<text x="512" y="252" text-anchor="middle" font-family="system-ui, sans-serif" font-size="21" fill="#172b40">process</text>
+<rect x="702" y="170" width="274" height="111" rx="13" fill="#fff" stroke="#69421c" stroke-width="2"/>
+<circle cx="839" cy="191" r="5" fill="#69421c"/>
+<text x="839" y="226" text-anchor="middle" font-family="system-ui, sans-serif" font-size="21" fill="#172b40">Opinion with</text>
+<text x="839" y="252" text-anchor="middle" font-family="system-ui, sans-serif" font-size="21" fill="#172b40">reasoning</text>
+</svg>
