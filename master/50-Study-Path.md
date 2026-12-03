@@ -1,24 +1,28 @@
 ---
-document_id: "university_communication_and_media_studies_en:study-path"
-series_id: "university_communication_and_media_studies_en:_index"
-series_part: 40
-document_version: "1.0.2"
-created: "2026-11-27"
-updated: "2026-12-01"
-title: "Study path"
-author: "Stephan Kühn"
-document_type: "Support page"
-project_name: "Learning Courses"
-course: "communication and media studies"
-language: "en"
-group: "Course support"
-study_level: "University · Bachelor foundations"
-study_role: "Learning support"
-categories: ["Education/Learning Courses", "University/Communication and Media Studies"]
-keywords: ["Communication and Media Studies", "Study path"]
-website: "https://monowlith.com"
-github: "https://github.com/monowlith-com/learning-courses-university-communication-and-media-studies-en"
-license: "CC BY-NC-SA 4.0 International"
+document_id: university_communication_and_media_studies_en:study-path
+series_id: university_communication_and_media_studies_en:_index
+series_part: 103
+document_version: 1.0.3
+created: '2026-11-27'
+updated: '2026-12-03'
+title: Study path
+author: Stephan Kühn
+document_type: Support page
+project_name: Learning Courses
+course: communication and media studies
+language: en
+group: Course support
+study_level: University · Bachelor foundations
+study_role: Learning support
+categories:
+- Education/Learning Courses
+- University/Communication and Media Studies
+keywords:
+- Communication and Media Studies
+- Study path
+website: https://monowlith.com
+github: https://github.com/monowlith-com/learning-courses-university-communication-and-media-studies-en
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Study path {#study-path}
@@ -52,3 +56,16 @@ Read [M12-L1](30-M12-L01.md) and write a dated protocol. Code the twelve items i
 | Transparency | Initial codes, final codes, and deviations retained | One part of the documentation missing | Initial and final results mixed |
 
 Use the maximum of ten points for self-assessment. For any criterion scoring zero, revisit the relevant lesson. The [sources](60-Sources.md) page maps external evidence to lessons.
+
+
+## Advanced pathways {#S4}
+
+M13–M16 extend Bachelor foundations through methods labs, media institutions, design and research projects. M17–M19 are advanced Master’s-level options; use M13 as preparation. Laboratory appendices contain reproducible files and tasks. Choose a pathway according to your objectives; this self-study course is not an accredited degree.
+
+- [Pretesting and piloting](30-M13-L01.md)
+- [Comparing theories and testable predictions](30-M14-L01.md)
+- [Book and digital publishing](30-M15-L01.md)
+- [Proposal and project review](30-M16-L01.md)
+- [Regression, moderation and exploratory factor analysis](30-M17-L01.md)
+- [Media psychological effect designs: time, measurement and heterogeneity](30-M18-L01.md)
+- [Media business models and scenarios](30-M19-L01.md)

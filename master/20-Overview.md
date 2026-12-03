@@ -1,24 +1,28 @@
 ---
-document_id: "university_communication_and_media_studies_en:_index"
-series_id: "university_communication_and_media_studies_en:_index"
+document_id: university_communication_and_media_studies_en:_index
+series_id: university_communication_and_media_studies_en:_index
 series_part: 2
-document_version: "1.0.2"
-created: "2026-11-27"
-updated: "2026-12-01"
-title: "Course overview – Communication and Media Studies"
-author: "Stephan Kühn"
-document_type: "Support page"
-project_name: "Learning Courses"
-course: "communication and media studies"
-language: "en"
-group: "Course support"
-study_level: "University · Bachelor foundations"
-study_role: "Learning support"
-categories: ["Education/Learning Courses", "University/Communication and Media Studies"]
-keywords: ["Communication and Media Studies", "Course overview – Communication and Media Studies"]
-website: "https://monowlith.com"
-github: "https://github.com/monowlith-com/learning-courses-university-communication-and-media-studies-en"
-license: "CC BY-NC-SA 4.0 International"
+document_version: 1.0.3
+created: '2026-11-27'
+updated: '2026-12-03'
+title: Course overview – Communication and Media Studies
+author: Stephan Kühn
+document_type: Support page
+project_name: Learning Courses
+course: communication and media studies
+language: en
+group: Course support
+study_level: University · Bachelor foundations
+study_role: Learning support
+categories:
+- Education/Learning Courses
+- University/Communication and Media Studies
+keywords:
+- Communication and Media Studies
+- Course overview – Communication and Media Studies
+website: https://monowlith.com
+github: https://github.com/monowlith-com/learning-courses-university-communication-and-media-studies-en
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Course overview – Communication and Media Studies {#kurseinstieg}
@@ -27,7 +31,7 @@ license: "CC BY-NC-SA 4.0 International"
 
 This self-study course introduces public and mediated communication at undergraduate level. Start with models and methods, apply them to journalism, public relations, reception, and platforms, and finish by writing an auditable short study. The fictional case of Lindenhafen runs through the course. Its city council is considering a trial closure of a bridge over eight weekends. At the start of the case the council has yet to decide.
 
-The course assumes reading skills, percentage calculations, and a willingness to test interpretations against evidence. A spreadsheet can help in the research workshop. The course offers 36 lessons with exercises and solutions, 36 instructional figures in each language, and a fictional training corpus. Allow around 36–48 hours. The intended outcomes include applying theories of communication, comparing media structures, designing studies, and assessing the scope of empirical conclusions.
+The course assumes reading skills, percentage calculations, and a willingness to test interpretations against evidence. A spreadsheet can help in the research workshop. The course offers 69 lessons with exercises and solutions, 69 instructional figures in each language, and a fictional training corpus. Allow around 36–48 hours for M1–M12; advanced lessons and laboratory work require additional time. The intended outcomes include applying theories of communication, comparing media structures, designing studies, and assessing the scope of empirical conclusions.
 
 ## Modules and lessons {#S2}
 
@@ -126,6 +130,74 @@ Carry out a small content analysis from question to auditable report.
 - [M12-L1 – Preparing a study protocol](30-M12-L01.md)
 - [M12-L2 – Coding, comparing, and analyzing](30-M12-L02.md)
 - [M12-L3 – Writing and auditing findings](30-M12-L03.md)
+
+### M13 – Quantitative research workshop
+
+Advanced study: Quantitative research workshop.
+
+- [M13-L1 – Pretesting and piloting](30-M13-L01.md)
+- [M13-L2 – Data preparation and audit trail](30-M13-L02.md)
+- [M13-L3 – Randomized media experiment and inference](30-M13-L03.md)
+- [M13-L4 – Statistical inference and reproducible analysis](30-M13-L04.md)
+- [M13-L5 – Extension: complex samples and design weights](30-M13-L05.md)
+
+### M14 – Theories, change and media institutions
+
+Advanced study: Theories, change and media institutions.
+
+- [M14-L1 – Comparing theories and testable predictions](30-M14-L01.md)
+- [M14-L2 – Press freedom and personality rights](30-M14-L02.md)
+- [M14-L3 – Media change at three levels of analysis](30-M14-L03.md)
+- [M14-L4 – Comparing journalism, PR and advertising](30-M14-L04.md)
+- [M14-L5 – Interdisciplinary explanatory models](30-M14-L05.md)
+
+### M15 – Publishing and educational formats
+
+Advanced study: Publishing and educational formats.
+
+- [M15-L1 – Book and digital publishing](30-M15-L01.md)
+- [M15-L2 – Foundations of media education](30-M15-L02.md)
+- [M15-L3 – Digital media formats and semantic web design](30-M15-L03.md)
+- [M15-L4 – Supplement: image and video formats](30-M15-L04.md)
+
+### M16 – Independent research projects and portfolio
+
+Advanced study: Independent research projects and portfolio.
+
+- [M16-L1 – Proposal and project review](30-M16-L01.md)
+- [M16-L2 – Independent research project: data collection](30-M16-L02.md)
+- [M16-L3 – Independent research project: comparison](30-M16-L03.md)
+- [M16-L4 – Cross-media portfolio and user testing](30-M16-L04.md)
+
+### M17 – Advanced research methods
+
+Advanced study: Advanced research methods.
+
+- [M17-L1 – Regression, moderation and exploratory factor analysis](30-M17-L01.md)
+- [M17-L2 – Qualitative analysis and mixed-methods integration](30-M17-L02.md)
+- [M17-L3 – Computational communication: data pipeline and validation](30-M17-L03.md)
+- [M17-L4 – Measurement and structural models](30-M17-L04.md)
+- [M17-L5 – Secondary analysis with documented data](30-M17-L05.md)
+
+### M18 – Media effects and public communication
+
+Advanced study: Media effects and public communication.
+
+- [M18-L1 – Media psychological effect designs: time, measurement and heterogeneity](30-M18-L01.md)
+- [M18-L2 – Public opinion and political communication](30-M18-L02.md)
+- [M18-L3 – Journalism research and trust](30-M18-L03.md)
+- [M18-L4 – Strategic communication and evaluation](30-M18-L04.md)
+- [M18-L5 – Science communication and uncertainty](30-M18-L05.md)
+
+### M19 – Media management and research transfer
+
+Advanced study: Media management and research transfer.
+
+- [M19-L1 – Media business models and scenarios](30-M19-L01.md)
+- [M19-L2 – Professional roles in digital media change](30-M19-L02.md)
+- [M19-L3 – Media organisation and project management](30-M19-L03.md)
+- [M19-L4 – Programming interactive media artefacts](30-M19-L04.md)
+- [M19-L5 – Research colloquium and revision](30-M19-L05.md)
 
 ## Course support {#S3}
 
